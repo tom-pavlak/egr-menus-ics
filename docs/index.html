@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EGR Menu Calendars · Unofficial community project</title>
+  <meta name="description" content="Unofficial breakfast and lunch calendar subscriptions for East Grand Rapids schools.">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./copy.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="./lunchbox.webp" alt="">
+      <p class="badge">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <rect x="2" y="4" width="20" height="18" rx="3"/>
+          <path d="M7 2v4m10-4v4M2 9h20M7 14h.5m4.5 0h.5m4.5 0h.5M7 18h.5m4.5 0h.5"/>
+        </svg>
+        Unofficial community project
+      </p>
+      <h1>EGR Menu Calendars</h1>
+      <p class="subtitle">Subscribe to school breakfast and lunch menus with calendar feeds (ICS). Updated daily.</p>
+      <p>This site is not affiliated with or endorsed by East Grand Rapids Public Schools.</p>
+      <a href="https://www.egrps.org/district-information/departments/operations/food-service/menus">View official menus ↗</a>
+    </header>
+    <p>Copy a link and paste it into your calendar app to subscribe.</p>
+
+    <section>
+      <h2>Elementary Schools</h2>
+      <ul>
+        <li>
+          <span>Breakfast · All elementary schools</span>
+          <input readonly aria-label="Breakfast · All elementary schools subscription link" value="{{SITE_URL}}/feeds/elementary-breakfast.ics">
+        </li>
+        <li>
+          <span>Breton Downs Lunch</span>
+          <input readonly aria-label="Breton Downs Lunch subscription link" value="{{SITE_URL}}/feeds/breton-downs-lunch.ics">
+        </li>
+        <li>
+          <span>Lakeside Lunch</span>
+          <input readonly aria-label="Lakeside Lunch subscription link" value="{{SITE_URL}}/feeds/lakeside-lunch.ics">
+        </li>
+        <li>
+          <span>Wealthy Lunch</span>
+          <input readonly aria-label="Wealthy Lunch subscription link" value="{{SITE_URL}}/feeds/wealthy-lunch.ics">
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2>Middle School</h2>
+      <ul>
+        <li>
+          <span>Breakfast</span>
+          <input readonly aria-label="Middle School Breakfast subscription link" value="{{SITE_URL}}/feeds/middle-school-breakfast.ics">
+        </li>
+        <li>
+          <span>Lunch</span>
+          <input readonly aria-label="Middle School Lunch subscription link" value="{{SITE_URL}}/feeds/middle-school-lunch.ics">
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2>High School</h2>
+      <ul>
+        <li>
+          <span>Breakfast</span>
+          <input readonly aria-label="High School Breakfast subscription link" value="{{SITE_URL}}/feeds/high-school-breakfast.ics">
+        </li>
+        <li>
+          <span>Lunch</span>
+          <input readonly aria-label="High School Lunch subscription link" value="{{SITE_URL}}/feeds/high-school-lunch.ics">
+        </li>
+      </ul>
+    </section>
+    <div class="sr-only" role="status"></div>
+
+    <section>
+      <h2>How to subscribe</h2>
+      <details>
+        <summary>Apple Calendar</summary>
+        <p>On iPhone, open Calendar and tap Calendars → Add Calendar → Add Subscription Calendar. Paste the link, tap Subscribe and save.</p>
+        <p>On Mac, choose File → New Calendar Subscription. Paste the link and click Subscribe.</p>
+      </details>
+      <details>
+        <summary>Google Calendar</summary>
+        <p>On a computer, open Google Calendar. Click + next to Other calendars, then choose From URL. Paste the link and click Add calendar.</p>
+      </details>
+      <details>
+        <summary>Outlook</summary>
+        <p>Open Calendar in Outlook on the web. Choose Add calendar → Subscribe from web. Paste the link, give the calendar a name and select Import.</p>
+      </details>
+      <p class="note">Your calendar app may take a while to show changes.</p>
+    </section>
+    <footer>
+      <span>Last updated {{UPDATED}}</span>
+      <a href="https://github.com/tom-pavlak/egr-menus-ics">GitHub ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
