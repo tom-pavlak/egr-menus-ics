@@ -56,6 +56,8 @@ class BuildTests(unittest.TestCase):
         self.assertCountEqual([self.site / href for href in links.feeds],
                               (self.site / "feeds").glob("*.ics"))
         self.assertEqual((self.site / "feeds/lakeside-lunch.ics").read_text(), "Lakeside Lunch")
+        for call in run.call_args_list:
+            self.assertNotIn("--prefix", call.args[0])
         retries = [call.args[0][-2:] for call in run.call_args_list if "--menu-id" in call.args[0]]
         self.assertEqual(retries, [["--menu-id", "137622"]])
 

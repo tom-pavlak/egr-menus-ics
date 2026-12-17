@@ -32,7 +32,6 @@ def build_feed(destination, school_id, meal, menu_id, label):
         "--district-id", str(DISTRICT_ID),
         "--school-id", str(school_id),
         "--meal", meal,
-        "--prefix", label,
         "--calendar-name", label,
         "--output", str(destination),
     ]
